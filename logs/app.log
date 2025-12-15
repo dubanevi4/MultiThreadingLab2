@@ -1,0 +1,184 @@
+2025-12-13 00:06:09 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 1.548582667725361 мин
+2025-12-13 00:06:09 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-101
+2025-12-13 00:06:09 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 2.4507016631891716 мин
+2025-12-13 00:06:09 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-102
+2025-12-13 00:06:09 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 1.7805898817818617 мин
+2025-12-13 00:06:09 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-103
+2025-12-13 00:06:09 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 served or queued
+2025-12-13 00:06:09 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 served or queued
+2025-12-13 00:06:09 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 served or queued
+2025-12-13 00:06:09 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete
+2025-12-13 00:10:23 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 0.7742793960392806 мин
+2025-12-13 00:10:23 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-103
+2025-12-13 00:10:23 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 1.3546173895660605 мин
+2025-12-13 00:10:23 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-101
+2025-12-13 00:10:23 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, ETA ≈ 2.4507016631891716 мин
+2025-12-13 00:10:23 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-102
+2025-12-13 00:10:23 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 served or queued
+2025-12-13 00:10:23 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 served or queued
+2025-12-13 00:10:23 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 served or queued
+2025-12-13 00:10:23 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete
+2025-12-13 00:36:21 [pool-3-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-101
+2025-12-13 00:36:21 [pool-3-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-102
+2025-12-13 00:36:21 [pool-3-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.AvailableState - Taxi TX-003 accepted offer for passenger P-103
+2025-12-13 00:36:21 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 request submitted
+2025-12-13 00:36:21 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 request submitted
+2025-12-13 00:36:21 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 request submitted
+2025-12-13 00:36:21 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: {:.2f} km, ETA: 0.65 ms
+2025-12-13 00:36:21 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: {:.2f} km, ETA: 2.12 ms
+2025-12-13 00:36:21 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: {:.2f} km, ETA: 1.29 ms
+2025-12-13 00:36:51 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete
+2025-12-13 00:38:59 [pool-3-thread-1] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-001 accepted offer for passenger P-101
+2025-12-13 00:38:59 [pool-3-thread-2] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-003 accepted offer for passenger P-102
+2025-12-13 00:38:59 [pool-3-thread-3] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-002 accepted offer for passenger P-103
+2025-12-13 00:38:59 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 request submitted
+2025-12-13 00:38:59 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 request submitted
+2025-12-13 00:38:59 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 request submitted
+2025-12-13 00:38:59 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: 2.12 km, ETA: 152698 ms
+2025-12-13 00:38:59 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to pickup, distance: 1.36 km, ETA: 122166 ms
+2025-12-13 00:38:59 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to pickup, distance: 2.32 km, ETA: 238246 ms
+2025-12-13 00:39:29 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Loaded 5 taxis and 10 passenger requests
+2025-12-13 00:43:03 [pool-3-thread-4] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 5.0 for passenger P-104
+2025-12-13 00:43:03 [pool-3-thread-10] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-001 accepted offer for passenger P-110
+2025-12-13 00:43:03 [pool-3-thread-8] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 4.0 for passenger P-108
+2025-12-13 00:43:03 [pool-3-thread-6] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-004 accepted offer for passenger P-106
+2025-12-13 00:43:03 [pool-3-thread-7] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 5.0 for passenger P-107
+2025-12-13 00:43:03 [pool-3-thread-3] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-103
+2025-12-13 00:43:03 [pool-3-thread-9] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-002 accepted offer for passenger P-109
+2025-12-13 00:43:03 [pool-3-thread-1] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-005 accepted offer for passenger P-101
+2025-12-13 00:43:03 [pool-3-thread-2] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-003 accepted offer for passenger P-102
+2025-12-13 00:43:03 [pool-3-thread-5] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-105
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-107 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-108 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-104 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-105 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-106 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-110 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-109 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 request submitted
+2025-12-13 00:43:03 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Waiting for all taxi movements to complete (simulation runs 60x faster)...
+2025-12-13 00:43:03 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to pickup, distance: 0.66 km, ETA: 0.99 s
+2025-12-13 00:43:03 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 moving to pickup, distance: 1.79 km, ETA: 2.83 s
+2025-12-13 00:43:03 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: 2.12 km, ETA: 2.54 s
+2025-12-13 00:43:03 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 moving to pickup, distance: 1.33 km, ETA: 1.77 s
+2025-12-13 00:43:03 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to pickup, distance: 0.55 km, ETA: 0.95 s
+2025-12-13 00:43:04 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 arrived at pickup for passenger P-109
+2025-12-13 00:43:04 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-002 picked up passenger P-109
+2025-12-13 00:43:04 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 arrived at pickup for passenger P-110
+2025-12-13 00:43:04 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-001 picked up passenger P-110
+2025-12-13 00:43:05 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 arrived at pickup for passenger P-106
+2025-12-13 00:43:05 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-004 picked up passenger P-106
+2025-12-13 00:43:05 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 arrived at pickup for passenger P-102
+2025-12-13 00:43:05 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-003 picked up passenger P-102
+2025-12-13 00:43:06 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 arrived at pickup for passenger P-101
+2025-12-13 00:43:06 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-005 picked up passenger P-101
+2025-12-13 00:43:06 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete - all taxis finished their rides
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Loaded 5 taxis and 10 passenger requests
+2025-12-13 00:47:14 [pool-3-thread-2] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 4.0 for passenger P-102
+2025-12-13 00:47:14 [pool-3-thread-1] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-003 accepted offer for passenger P-101
+2025-12-13 00:47:14 [pool-3-thread-3] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-103
+2025-12-13 00:47:14 [pool-3-thread-7] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 5.0 for passenger P-107
+2025-12-13 00:47:14 [pool-3-thread-8] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-002 accepted offer for passenger P-108
+2025-12-13 00:47:14 [pool-3-thread-9] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-109
+2025-12-13 00:47:14 [pool-3-thread-4] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-005 accepted offer for passenger P-104
+2025-12-13 00:47:14 [pool-3-thread-6] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-001 accepted offer for passenger P-106
+2025-12-13 00:47:14 [pool-3-thread-10] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-004 accepted offer for passenger P-110
+2025-12-13 00:47:14 [pool-3-thread-5] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-105
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-109 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-105 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-107 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-108 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-110 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-104 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-106 request submitted
+2025-12-13 00:47:14 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Waiting for all taxi movements to complete (simulation runs 60x faster)...
+2025-12-13 00:47:14 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: 1.29 km, ETA: 1.55 s
+2025-12-13 00:47:14 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to pickup, distance: 2.38 km, ETA: 4.07 s
+2025-12-13 00:47:14 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 moving to pickup, distance: 2.13 km, ETA: 3.36 s
+2025-12-13 00:47:14 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 moving to pickup, distance: 1.64 km, ETA: 2.18 s
+2025-12-13 00:47:14 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to pickup, distance: 0.29 km, ETA: 0.44 s
+2025-12-13 00:47:15 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 arrived at pickup for passenger P-106
+2025-12-13 00:47:15 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-001 picked up passenger P-106
+2025-12-13 00:47:15 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to dropoff, distance: 4.92 km, ETA: 7.38 s
+2025-12-13 00:47:16 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 arrived at pickup for passenger P-101
+2025-12-13 00:47:16 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-003 picked up passenger P-101
+2025-12-13 00:47:16 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to dropoff, distance: 8.17 km, ETA: 9.80 s
+2025-12-13 00:47:16 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 arrived at pickup for passenger P-110
+2025-12-13 00:47:16 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-004 picked up passenger P-110
+2025-12-13 00:47:16 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 moving to dropoff, distance: 3.97 km, ETA: 5.29 s
+2025-12-13 00:47:18 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 arrived at pickup for passenger P-104
+2025-12-13 00:47:18 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-005 picked up passenger P-104
+2025-12-13 00:47:18 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 moving to dropoff, distance: 7.13 km, ETA: 11.26 s
+2025-12-13 00:47:18 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 arrived at pickup for passenger P-108
+2025-12-13 00:47:18 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-002 picked up passenger P-108
+2025-12-13 00:47:18 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to dropoff, distance: 4.92 km, ETA: 8.43 s
+2025-12-13 00:47:22 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 arrived at dropoff for passenger P-110
+2025-12-13 00:47:22 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-004 dropped off passenger P-110 and is now available
+2025-12-13 00:47:22 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 arrived at dropoff for passenger P-106
+2025-12-13 00:47:22 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-001 dropped off passenger P-106 and is now available
+2025-12-13 00:47:26 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 arrived at dropoff for passenger P-101
+2025-12-13 00:47:26 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-003 dropped off passenger P-101 and is now available
+2025-12-13 00:47:27 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 arrived at dropoff for passenger P-108
+2025-12-13 00:47:27 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-002 dropped off passenger P-108 and is now available
+2025-12-13 00:47:29 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 arrived at dropoff for passenger P-104
+2025-12-13 00:47:29 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-005 dropped off passenger P-104 and is now available
+2025-12-13 00:47:29 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete - all taxis finished their rides and are available
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Loaded 5 taxis and 10 passenger requests
+2025-12-14 16:34:47 [pool-3-thread-8] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 4.0 for passenger P-108
+2025-12-14 16:34:47 [pool-3-thread-9] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-109
+2025-12-14 16:34:47 [pool-3-thread-7] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 5.0 for passenger P-107
+2025-12-14 16:34:47 [pool-3-thread-3] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-103
+2025-12-14 16:34:47 [pool-3-thread-5] WARN  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - No available taxi within radius 6.0 for passenger P-105
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-109 request submitted
+2025-12-14 16:34:47 [pool-3-thread-2] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-003 accepted offer for passenger P-102
+2025-12-14 16:34:47 [pool-3-thread-10] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-004 accepted offer for passenger P-110
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-107 request submitted
+2025-12-14 16:34:47 [pool-3-thread-4] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-005 accepted offer for passenger P-104
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-108 request submitted
+2025-12-14 16:34:47 [pool-3-thread-1] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-002 accepted offer for passenger P-101
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-105 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-103 request submitted
+2025-12-14 16:34:47 [pool-3-thread-6] INFO  lt.esdc.multithreading.lab2.uber.dispatch.DispatchCenter - Taxi TX-001 accepted offer for passenger P-106
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-106 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-110 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-104 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-101 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Result: Passenger P-102 request submitted
+2025-12-14 16:34:47 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Waiting for all taxi movements to complete (simulation runs 60x faster)...
+2025-12-14 16:34:47 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to pickup, distance: 1.58 km, ETA: 2.71 s
+2025-12-14 16:34:47 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 moving to pickup, distance: 2.13 km, ETA: 3.36 s
+2025-12-14 16:34:47 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 moving to pickup, distance: 1.64 km, ETA: 2.18 s
+2025-12-14 16:34:47 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to pickup, distance: 2.12 km, ETA: 2.54 s
+2025-12-14 16:34:47 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to pickup, distance: 0.29 km, ETA: 0.44 s
+2025-12-14 16:34:48 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 arrived at pickup for passenger P-106
+2025-12-14 16:34:48 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-001 picked up passenger P-106
+2025-12-14 16:34:48 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 moving to dropoff, distance: 4.92 km, ETA: 7.38 s
+2025-12-14 16:34:49 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 arrived at pickup for passenger P-110
+2025-12-14 16:34:49 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-004 picked up passenger P-110
+2025-12-14 16:34:49 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 moving to dropoff, distance: 3.97 km, ETA: 5.29 s
+2025-12-14 16:34:50 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 arrived at pickup for passenger P-102
+2025-12-14 16:34:50 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-003 picked up passenger P-102
+2025-12-14 16:34:50 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 moving to dropoff, distance: 4.88 km, ETA: 5.85 s
+2025-12-14 16:34:50 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 arrived at pickup for passenger P-101
+2025-12-14 16:34:50 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-002 picked up passenger P-101
+2025-12-14 16:34:50 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 moving to dropoff, distance: 8.17 km, ETA: 14.00 s
+2025-12-14 16:34:50 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 arrived at pickup for passenger P-104
+2025-12-14 16:34:50 [pool-2-thread-5] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToPickupState - Taxi TX-005 picked up passenger P-104
+2025-12-14 16:34:50 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 moving to dropoff, distance: 7.13 km, ETA: 11.26 s
+2025-12-14 16:34:55 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-004 arrived at dropoff for passenger P-110
+2025-12-14 16:34:55 [pool-2-thread-1] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-004 dropped off passenger P-110 and is now available
+2025-12-14 16:34:55 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-001 arrived at dropoff for passenger P-106
+2025-12-14 16:34:55 [pool-2-thread-6] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-001 dropped off passenger P-106 and is now available
+2025-12-14 16:34:56 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-003 arrived at dropoff for passenger P-102
+2025-12-14 16:34:56 [pool-2-thread-4] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-003 dropped off passenger P-102 and is now available
+2025-12-14 16:35:02 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-005 arrived at dropoff for passenger P-104
+2025-12-14 16:35:02 [pool-2-thread-2] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-005 dropped off passenger P-104 and is now available
+2025-12-14 16:35:04 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.domain.Taxi - Taxi TX-002 arrived at dropoff for passenger P-101
+2025-12-14 16:35:04 [pool-2-thread-3] INFO  lt.esdc.multithreading.lab2.uber.state.EnRouteToDropoffState - Taxi TX-002 dropped off passenger P-101 and is now available
+2025-12-14 16:35:04 [main] INFO  lt.esdc.multithreading.lab2.uber.app.Main - Simulation complete - all taxis finished their rides and are available
